@@ -1,0 +1,20 @@
+{
+  "name": "piecewise_regression",
+  "package": "piecewise-regression",
+  "version": "1.0.0",
+  "title": "مكتبة piecewise_regression — مكتبة piecewise_regression للغة APL للغة APL",
+  "description": "مكتبة piecewise_regression للغة APL. كلمات عربية للغة APL تلف حزمة piecewise_regression.",
+  "entry": "piecewise_regression_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "piecewise-regression"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "piecewise_regression"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-piecewise_regression"
+}
