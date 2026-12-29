@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة piecewise_regression للغة APL
 
 مكتبة piecewise_regression للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `piecewise_regression`.
